@@ -1,0 +1,2 @@
+The receiving digital gadget uses [word clock](http://word-clock.com/) to lock to the incoming digital signal. A word clock or word clock is a clock signal used in digital audio electronics to synchronize other devices such as digital audio tape machines and compact disc players that communicate via digital audio signals. The word clock gets its moniker from the fact that it time stamps each audio sample.
+More Info : https://word-clock.com/
